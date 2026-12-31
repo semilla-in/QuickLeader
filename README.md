@@ -32,7 +32,7 @@ QuickLeader es un programa para Windows que agrega etiquetas, notas y marcas a u
 - **Directo del portapapeles:** al abrir, carga la imagen que tengas copiada.
 - **Notas en la imagen:** al copiar, la lista queda debajo de la imagen. Un interruptor permite dejarla por fuera.
 - **Marcas a tu gusto:** círculo, rectángulo y flecha, con el color, la opacidad y el grosor que elijas. El fondo se aplica al círculo y al rectángulo.
-- **Gotero:** muestra el color bajo el cursor y copia su código hexadecimal.
+- **Colores señalados:** el gotero muestra el color bajo el cursor. Con un clic crea una etiqueta con ese color, su código hexadecimal y su nota.
 - **Zoom:** acerca la imagen hasta 800 % para señalar con precisión.
 - **Nada se pierde sin aviso:** si cierras con cambios sin copiar, te pregunta qué hacer.
 
@@ -60,7 +60,7 @@ El programa no está firmado: Windows puede mostrar un aviso la primera vez que 
 | Cambiar de herramienta | Pulsa **L**, **C**, **R**, **F** o **G** (gotero) |
 | Separar la etiqueta del punto que señala | Arrastra desde el punto al crearla, hasta 1 cm |
 | Mover una etiqueta | Arrástrala. Si está separada, arrastra su punto de origen |
-| Copiar un color | Elige el gotero y haz clic en la imagen |
+| Señalar un color | Elige el gotero y haz clic en la imagen. Al mover el punto, toma el color del nuevo lugar |
 | Cambiar una marca | Elígela y arrastra sus puntos, o cambia su color, **Fondo** y **Borde** |
 | Dejar solo el borde o solo el fondo | Lleva a 0 % el control del otro |
 | Hacer un círculo o un cuadrado perfecto | Mantén **Mayús** mientras arrastras |

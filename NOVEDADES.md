@@ -4,6 +4,11 @@ Cambios de cada versión, de la más reciente a la más antigua.
 
 [Descargar la versión más reciente](https://github.com/semilla-in/QuickLeader/releases/latest) · [Volver al inicio](README.md)
 
+## Versión 0.4
+
+- **Etiquetas de color:** el gotero ya no copia el código al portapapeles. Ahora crea una etiqueta con el color y su código hexadecimal.
+- **Colores en las notas:** cada color aparece junto a su nota, en el panel y en la lista de la imagen copiada.
+
 ## Versión 0.3
 
 Primera versión publicada:
