@@ -1,0 +1,97 @@
+<p align="center">
+  <img src="docs/logo.png" alt="Logo de QuickLeader" width="128">
+</p>
+
+<h1 align="center">QuickLeader</h1>
+
+<p align="center">
+  <b>Señala y explica lo importante de una imagen, y pégala donde quieras.</b>
+</p>
+
+QuickLeader es un programa para Windows que agrega etiquetas, notas y marcas a una imagen copiada. Sirve para explicar una captura, revisar un diseño o dar indicaciones sobre una foto.
+
+<p align="center">
+  <img src="docs/captura_principal.png" alt="Ventana de QuickLeader con un tablero de ventas anotado: tres etiquetas, un rectángulo, una flecha y un círculo, con las notas a la derecha" width="800">
+</p>
+
+## Descarga
+
+<p align="center">
+  <a href="https://github.com/semilla-in/QuickLeader/releases/latest/download/QuickLeader.zip"><img src="docs/descargar_windows.png" alt="Descargar QuickLeader para Windows" width="320"></a>
+</p>
+
+<p align="center">
+  <a href="NOVEDADES.md"><img src="docs/enlace_novedades.png" alt="Novedades de cada versión" width="320"></a>
+  <a href="https://github.com/semilla-in/QuickLeader/releases"><img src="docs/enlace_versiones.png" alt="Versiones anteriores" width="320"></a>
+</p>
+
+## Características
+
+- **Etiquetas en orden:** cada clic crea la letra que sigue. Si borras una, las demás se reordenan.
+- **Notas dictadas o escritas:** el micrófono de cada nota convierte tu voz en texto, sin internet.
+- **Directo del portapapeles:** al abrir, carga la imagen que tengas copiada.
+- **Notas en la imagen:** al copiar, la lista queda debajo de la imagen. Un interruptor permite dejarla por fuera.
+- **Marcas a tu gusto:** círculo, rectángulo y flecha, con el color, la opacidad y el grosor que elijas. El fondo se aplica al círculo y al rectángulo.
+- **Gotero:** muestra el color bajo el cursor y copia su código hexadecimal.
+- **Zoom:** acerca la imagen hasta 800 % para señalar con precisión.
+- **Nada se pierde sin aviso:** si cierras con cambios sin copiar, te pregunta qué hacer.
+
+## Instalación
+
+1. [Descarga `QuickLeader.zip`](#descarga).
+2. Extrae la carpeta donde quieras conservarla.
+3. Abre `QuickLeader.exe`.
+
+Para actualizar, reemplaza la carpeta por la nueva. Tus preferencias se conservan.
+
+Requiere Windows de 64 bits con .NET Framework 4.8, que Windows 11 ya incluye. Se ha probado en Windows 11.
+
+El programa no está firmado: Windows puede mostrar un aviso la primera vez que lo abras.
+
+## Primeros pasos
+
+1. Copia una imagen o haz una captura.
+2. Abre QuickLeader y haz clic en el punto que quieres señalar.
+3. Escribe la nota, o pulsa el micrófono y díctala.
+4. Pulsa **Ctrl + C** y pega el resultado en otro programa.
+
+| Para… | Haz esto |
+|---|---|
+| Cambiar de herramienta | Pulsa **L**, **C**, **R**, **F** o **G** (gotero) |
+| Separar la etiqueta del punto que señala | Arrastra desde el punto al crearla, hasta 1 cm |
+| Mover una etiqueta | Arrástrala. Si está separada, arrastra su punto de origen |
+| Copiar un color | Elige el gotero y haz clic en la imagen |
+| Cambiar una marca | Elígela y arrastra sus puntos, o cambia su color, **Fondo** y **Borde** |
+| Dejar solo el borde o solo el fondo | Lleva a 0 % el control del otro |
+| Hacer un círculo o un cuadrado perfecto | Mantén **Mayús** mientras arrastras |
+| Elegir un color | Pulsa el círculo de color, abajo a la izquierda |
+| Acercar o alejar | Usa el control de arriba, o **Ctrl** y la rueda del ratón |
+| Recorrer la imagen ampliada | Usa la rueda, las barras o arrastra con el botón central |
+| Volver al tamaño real | Pulsa el porcentaje del zoom, o **Ctrl + 1** |
+| Ver la imagen completa | Pulsa **Ctrl + 0** |
+| Borrar lo elegido | Pulsa **Supr** |
+| Deshacer o rehacer | Pulsa **Ctrl + Z** o **Ctrl + Y** |
+
+## Privacidad
+
+Las imágenes, las notas y la voz se procesan en tu equipo. No se envía nada por internet. Solo se guardan los colores elegidos y la opción de copiar las notas, en `%LOCALAPPDATA%\QuickLeader`.
+
+El dictado no agrega signos de puntuación.
+
+## Créditos y licencia
+
+QuickLeader se distribuye con [licencia MIT](LICENSE), © 2026 semilla.in.
+
+El reconocimiento de voz es de [Vosk](https://alphacephei.com/vosk/), de Alpha Cephei, con licencia Apache 2.0. El detalle está en [TERCEROS.md](TERCEROS.md).
+
+---
+<p align="center">
+  <a href="https://semilla.in">
+    <img src="docs/semilla_logo.png" height="32" alt="Semilla">
+  </a>
+<br>
+  <sub>Una iniciativa en pro de la educación desde un enfoque humanista,<br>
+  apoyada en la tecnología, el arte y el diseño.</sub>
+<br>
+  <a href="https://semilla.in"><b>semilla.in</b></a>
+</p>
