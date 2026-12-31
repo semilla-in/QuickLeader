@@ -4,6 +4,11 @@ Cambios de cada versión, de la más reciente a la más antigua.
 
 [Descargar la versión más reciente](https://github.com/semilla-in/QuickLeader/releases/latest) · [Volver al inicio](README.md)
 
+## Versión 0.8
+
+- **Recorte hacia fuera:** amplía la imagen y elige el color que rellena las zonas nuevas.
+- **Nueva imagen en otro proyecto:** al pegar sobre una imagen con anotaciones, puedes crear un proyecto nuevo en lugar de reemplazarla.
+
 ## Versión 0.7
 
 - **Recorte:** ajusta las esquinas y los lados de la imagen para dejar solo la parte que necesitas.

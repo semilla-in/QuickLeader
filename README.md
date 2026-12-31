@@ -34,7 +34,7 @@ QuickLeader es un programa para Windows que agrega etiquetas, notas y marcas a u
 - **Notas en la imagen:** al copiar, la lista queda debajo de la imagen. Un interruptor permite dejarla por fuera.
 - **Marcas a tu gusto:** círculo, rectángulo y flecha, con el color, la opacidad y el grosor que elijas. El fondo se aplica al círculo y al rectángulo.
 - **Colores señalados:** el gotero muestra el color bajo el cursor y la zona ampliada, para acertar en el píxel. Con un clic crea una etiqueta con ese color, su código hexadecimal y su nota.
-- **Recorte:** ajusta las esquinas y los lados para dejar solo la parte que necesitas.
+- **Recorte:** ajusta las esquinas y los lados para dejar solo la parte que necesitas, o amplía la imagen con el color de relleno que elijas.
 - **Zoom:** acerca la imagen hasta 800 % para señalar con precisión. Las etiquetas conservan su tamaño en pantalla.
 - **Proyectos guardados:** conserva la imagen con sus etiquetas, notas y marcas para seguir editándola después.
 - **Varias imágenes a la vez:** cada una se abre en su propia pestaña.
@@ -67,6 +67,7 @@ El programa no está firmado: Windows puede mostrar un aviso la primera vez que 
 | Mover una etiqueta | Arrástrala. Si está separada, arrastra su punto de origen |
 | Comentar la imagen completa | Escribe o dicta en **Nota general**, abajo a la derecha |
 | Recortar la imagen | Pulsa **X**, arrastra las esquinas o los lados y pulsa **Recortar** o **Enter**. Las etiquetas y marcas que queden fuera se quitan; **Ctrl + Z** las recupera |
+| Ampliar la imagen | Con el recorte activo, arrastra las esquinas o los lados hacia fuera y elige el color en **Relleno** |
 | Señalar un color | Elige el gotero y haz clic en la imagen. Al mover el punto, toma el color del nuevo lugar |
 | Cambiar una marca | Elígela y arrastra sus puntos, o cambia su color, **Fondo** y **Borde** |
 | Dejar solo el borde o solo el fondo | Lleva a 0 % el control del otro |
