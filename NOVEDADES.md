@@ -4,6 +4,11 @@ Cambios de cada versión, de la más reciente a la más antigua.
 
 [Descargar la versión más reciente](https://github.com/semilla-in/QuickLeader/releases/latest) · [Volver al inicio](README.md)
 
+## Versión 0.6
+
+- **Nota general:** escribe un comentario sobre toda la imagen, sin señalar un punto. Queda al final de las notas de la imagen copiada, con su propio título.
+- **Cierre más simple:** el aviso solo ofrece guardar el proyecto, cerrar o cancelar.
+
 ## Versión 0.5.1
 
 - **Zoom con la rueda:** gira la rueda del ratón para acercar o alejar, sin pulsar Ctrl. Para recorrer la imagen, arrastra con el botón central.

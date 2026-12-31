@@ -29,6 +29,7 @@ QuickLeader es un programa para Windows que agrega etiquetas, notas y marcas a u
 
 - **Etiquetas en orden:** cada clic crea la letra que sigue. Si borras una, las demás se reordenan.
 - **Notas dictadas o escritas:** el micrófono de cada nota convierte tu voz en texto, sin internet.
+- **Nota general:** escribe un comentario sobre toda la imagen, sin señalar un punto. Queda al final, con su propio título.
 - **Directo del portapapeles:** al abrir, carga la imagen que tengas copiada.
 - **Notas en la imagen:** al copiar, la lista queda debajo de la imagen. Un interruptor permite dejarla por fuera.
 - **Marcas a tu gusto:** círculo, rectángulo y flecha, con el color, la opacidad y el grosor que elijas. El fondo se aplica al círculo y al rectángulo.
@@ -37,7 +38,7 @@ QuickLeader es un programa para Windows que agrega etiquetas, notas y marcas a u
 - **Proyectos guardados:** conserva la imagen con sus etiquetas, notas y marcas para seguir editándola después.
 - **Varias imágenes a la vez:** cada una se abre en su propia pestaña.
 - **Fondo de damero:** elige el tamaño del cuadro y sus dos colores, para distinguir la imagen del fondo.
-- **Nada se pierde sin aviso:** si cierras con cambios sin copiar o sin guardar, te ofrece guardar el proyecto, copiar la imagen o ambas cosas.
+- **Nada se pierde sin aviso:** si cierras con cambios sin copiar o sin guardar, te ofrece guardar el proyecto.
 
 ## Instalación
 
@@ -63,6 +64,7 @@ El programa no está firmado: Windows puede mostrar un aviso la primera vez que 
 | Cambiar de herramienta | Pulsa **L**, **C**, **R**, **F** o **G** (gotero) |
 | Separar la etiqueta del punto que señala | Arrastra desde el punto al crearla, tan lejos como quieras |
 | Mover una etiqueta | Arrástrala. Si está separada, arrastra su punto de origen |
+| Comentar la imagen completa | Escribe en **Nota general**, abajo a la derecha |
 | Señalar un color | Elige el gotero y haz clic en la imagen. Al mover el punto, toma el color del nuevo lugar |
 | Cambiar una marca | Elígela y arrastra sus puntos, o cambia su color, **Fondo** y **Borde** |
 | Dejar solo el borde o solo el fondo | Lleva a 0 % el control del otro |
