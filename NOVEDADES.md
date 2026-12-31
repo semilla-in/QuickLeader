@@ -4,6 +4,14 @@ Cambios de cada versión, de la más reciente a la más antigua.
 
 [Descargar la versión más reciente](https://github.com/semilla-in/QuickLeader/releases/latest) · [Volver al inicio](README.md)
 
+## Versión 0.5
+
+- **Proyectos:** guarda la imagen con sus etiquetas, notas y marcas en un archivo `.qlp`, y sigue editándola después. La lista está en el panel derecho, con vista previa, nombre y fecha.
+- **Pestañas:** trabaja con varias imágenes a la vez.
+- **Etiquetas de tamaño fijo:** se ven igual con cualquier zoom, sin moverse del punto que señalan.
+- **Distancia libre:** separa la etiqueta de su punto tanto como quieras. Al arrastrarla, no se sale de la pantalla.
+- **Fondo de damero:** configura el tamaño del cuadro y los dos colores.
+
 ## Versión 0.4
 
 - **Etiquetas de color:** el gotero ya no copia el código al portapapeles. Ahora crea una etiqueta con el color y su código hexadecimal.

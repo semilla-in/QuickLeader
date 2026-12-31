@@ -33,8 +33,11 @@ QuickLeader es un programa para Windows que agrega etiquetas, notas y marcas a u
 - **Notas en la imagen:** al copiar, la lista queda debajo de la imagen. Un interruptor permite dejarla por fuera.
 - **Marcas a tu gusto:** círculo, rectángulo y flecha, con el color, la opacidad y el grosor que elijas. El fondo se aplica al círculo y al rectángulo.
 - **Colores señalados:** el gotero muestra el color bajo el cursor. Con un clic crea una etiqueta con ese color, su código hexadecimal y su nota.
-- **Zoom:** acerca la imagen hasta 800 % para señalar con precisión.
-- **Nada se pierde sin aviso:** si cierras con cambios sin copiar, te pregunta qué hacer.
+- **Zoom:** acerca la imagen hasta 800 % para señalar con precisión. Las etiquetas conservan su tamaño en pantalla.
+- **Proyectos guardados:** conserva la imagen con sus etiquetas, notas y marcas para seguir editándola después.
+- **Varias imágenes a la vez:** cada una se abre en su propia pestaña.
+- **Fondo de damero:** elige el tamaño del cuadro y sus dos colores, para distinguir la imagen del fondo.
+- **Nada se pierde sin aviso:** si cierras con cambios sin copiar o sin guardar, te pregunta qué hacer.
 
 ## Instalación
 
@@ -42,7 +45,7 @@ QuickLeader es un programa para Windows que agrega etiquetas, notas y marcas a u
 2. Extrae la carpeta donde quieras conservarla.
 3. Abre `QuickLeader.exe`.
 
-Para actualizar, reemplaza la carpeta por la nueva. Tus preferencias se conservan.
+Para actualizar, reemplaza la carpeta por la nueva. Tus preferencias y proyectos se conservan.
 
 Requiere Windows de 64 bits con .NET Framework 4.8, que Windows 11 ya incluye. Se ha probado en Windows 11.
 
@@ -58,7 +61,7 @@ El programa no está firmado: Windows puede mostrar un aviso la primera vez que 
 | Para… | Haz esto |
 |---|---|
 | Cambiar de herramienta | Pulsa **L**, **C**, **R**, **F** o **G** (gotero) |
-| Separar la etiqueta del punto que señala | Arrastra desde el punto al crearla, hasta 1 cm |
+| Separar la etiqueta del punto que señala | Arrastra desde el punto al crearla, tan lejos como quieras |
 | Mover una etiqueta | Arrástrala. Si está separada, arrastra su punto de origen |
 | Señalar un color | Elige el gotero y haz clic en la imagen. Al mover el punto, toma el color del nuevo lugar |
 | Cambiar una marca | Elígela y arrastra sus puntos, o cambia su color, **Fondo** y **Borde** |
@@ -69,12 +72,19 @@ El programa no está firmado: Windows puede mostrar un aviso la primera vez que 
 | Recorrer la imagen ampliada | Usa la rueda, las barras o arrastra con el botón central |
 | Volver al tamaño real | Pulsa el porcentaje del zoom, o **Ctrl + 1** |
 | Ver la imagen completa | Pulsa **Ctrl + 0** |
+| Guardar el proyecto | Pulsa el botón junto al logo, o **Ctrl + S** |
+| Abrir o eliminar un proyecto | Entra en **Proyectos**, en el panel derecho |
+| Abrir una pestaña nueva | Pulsa **+**, o **Ctrl + T** |
+| Cerrar la pestaña o pasar a la siguiente | Pulsa **Ctrl + W** o **Ctrl + Tab** |
+| Cambiar el fondo del editor | Pulsa el botón de cuadros, junto al porcentaje del zoom |
 | Borrar lo elegido | Pulsa **Supr** |
 | Deshacer o rehacer | Pulsa **Ctrl + Z** o **Ctrl + Y** |
 
 ## Privacidad
 
-Las imágenes, las notas y la voz se procesan en tu equipo. No se envía nada por internet. Solo se guardan los colores elegidos y la opción de copiar las notas, en `%LOCALAPPDATA%\QuickLeader`.
+Las imágenes, las notas y la voz se procesan en tu equipo. No se envía nada por internet.
+
+En `%LOCALAPPDATA%\QuickLeader` se guardan tus preferencias y, solo cuando pulsas guardar, tus proyectos. Cada uno es un archivo `.qlp` con la imagen original, las etiquetas, las notas y las marcas. Al eliminarlo de la lista se borra del equipo.
 
 El dictado no agrega signos de puntuación.
 
