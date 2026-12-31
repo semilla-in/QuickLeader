@@ -4,6 +4,12 @@ Cambios de cada versión, de la más reciente a la más antigua.
 
 [Descargar la versión más reciente](https://github.com/semilla-in/QuickLeader/releases/latest) · [Volver al inicio](README.md)
 
+## Versión 0.7
+
+- **Recorte:** ajusta las esquinas y los lados de la imagen para dejar solo la parte que necesitas.
+- **Nota general por voz:** díctala con su propio micrófono.
+- **Gotero con vista ampliada:** debajo del color y su código aparece la zona que señalas, con el píxel elegido marcado.
+
 ## Versión 0.6
 
 - **Nota general:** escribe un comentario sobre toda la imagen, sin señalar un punto. Queda al final de las notas de la imagen copiada, con su propio título.
