@@ -4,6 +4,12 @@ Cambios de cada versión, de la más reciente a la más antigua.
 
 [Descargar la versión más reciente](https://github.com/semilla-in/QuickLeader/releases/latest) · [Volver al inicio](README.md)
 
+## Versión 0.5.1
+
+- **Zoom con la rueda:** gira la rueda del ratón para acercar o alejar, sin pulsar Ctrl. Para recorrer la imagen, arrastra con el botón central.
+- **Un solo aviso al cerrar:** guarda el proyecto, copia la imagen o haz ambas cosas desde el mismo cuadro.
+- **Corrección:** al guardar todas las pestañas al cerrar, los proyectos ya guardados conservan su nombre.
+
 ## Versión 0.5
 
 - **Proyectos:** guarda la imagen con sus etiquetas, notas y marcas en un archivo `.qlp`, y sigue editándola después. La lista está en el panel derecho, con vista previa, nombre y fecha.

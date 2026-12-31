@@ -37,7 +37,7 @@ QuickLeader es un programa para Windows que agrega etiquetas, notas y marcas a u
 - **Proyectos guardados:** conserva la imagen con sus etiquetas, notas y marcas para seguir editándola después.
 - **Varias imágenes a la vez:** cada una se abre en su propia pestaña.
 - **Fondo de damero:** elige el tamaño del cuadro y sus dos colores, para distinguir la imagen del fondo.
-- **Nada se pierde sin aviso:** si cierras con cambios sin copiar o sin guardar, te pregunta qué hacer.
+- **Nada se pierde sin aviso:** si cierras con cambios sin copiar o sin guardar, te ofrece guardar el proyecto, copiar la imagen o ambas cosas.
 
 ## Instalación
 
@@ -68,8 +68,8 @@ El programa no está firmado: Windows puede mostrar un aviso la primera vez que 
 | Dejar solo el borde o solo el fondo | Lleva a 0 % el control del otro |
 | Hacer un círculo o un cuadrado perfecto | Mantén **Mayús** mientras arrastras |
 | Elegir un color | Pulsa el círculo de color, abajo a la izquierda |
-| Acercar o alejar | Usa el control de arriba, o **Ctrl** y la rueda del ratón |
-| Recorrer la imagen ampliada | Usa la rueda, las barras o arrastra con el botón central |
+| Acercar o alejar | Usa el control de arriba, o la rueda del ratón |
+| Recorrer la imagen ampliada | Arrastra con el botón central o usa las barras. **Mayús** y la rueda se mueven de lado |
 | Volver al tamaño real | Pulsa el porcentaje del zoom, o **Ctrl + 1** |
 | Ver la imagen completa | Pulsa **Ctrl + 0** |
 | Guardar el proyecto | Pulsa el botón junto al logo, o **Ctrl + S** |
