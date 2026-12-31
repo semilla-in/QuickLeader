@@ -8,6 +8,17 @@
   <b>Señala y explica lo importante de una imagen, y pégala donde quieras.</b>
 </p>
 
+<p align="center">
+  <a href="https://github.com/semilla-in/QuickLeader/releases/latest"><b>Versión 0.8.0</b></a> · 31 de diciembre de 2026
+</p>
+
+<p align="center">
+  <a href="https://github.com/topics/annotation"><code>annotation</code></a>
+  <a href="https://github.com/topics/screenshot"><code>screenshot</code></a>
+  <a href="https://github.com/topics/speech-to-text"><code>speech-to-text</code></a>
+  <a href="https://github.com/topics/windows"><code>windows</code></a>
+</p>
+
 QuickLeader es un programa para Windows que agrega etiquetas, notas y marcas a una imagen copiada. Sirve para explicar una captura, revisar un diseño o dar indicaciones sobre una foto.
 
 <p align="center">
