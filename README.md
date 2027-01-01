@@ -117,6 +117,50 @@ En `%LOCALAPPDATA%\QuickLeader` se guardan tus preferencias, tu librería, los i
 
 El dictado no agrega signos de puntuación.
 
+## Preguntas frecuentes
+
+<details>
+<summary><b>¿Qué necesito para usarlo?</b></summary>
+
+Windows de 64 bits con .NET Framework 4.8, que Windows 11 ya incluye. Extrae la carpeta y abre el programa; no hay que instalarlo.
+
+</details>
+
+<details>
+<summary><b>¿Por qué Windows puede mostrar una advertencia?</b></summary>
+
+Porque el programa no tiene firma digital. La advertencia puede aparecer la primera vez que lo abres.
+
+</details>
+
+<details>
+<summary><b>¿Cómo lo actualizo sin perder mis proyectos?</b></summary>
+
+Cierra el programa y reemplaza la carpeta por la nueva. Tus preferencias y proyectos se conservan.
+
+</details>
+
+<details>
+<summary><b>¿El dictado necesita internet?</b></summary>
+
+No. Tu voz se convierte en texto en tu propio equipo. El español viene incluido; inglés, chino, hindi y francés se descargan una sola vez, si los pides.
+
+</details>
+
+<details>
+<summary><b>¿Puedo seguir editando una imagen después?</b></summary>
+
+Sí. Guárdala como proyecto y conservas sus páginas, etiquetas, notas, textos y marcas. En **Elementos** puedes cambiar su orden o eliminarlos.
+
+</details>
+
+<details>
+<summary><b>¿Qué pasa con mis imágenes?</b></summary>
+
+Se quedan en tu equipo. El programa no las envía a ningún lugar, y tampoco tus notas ni tu voz.
+
+</details>
+
 ## Créditos y licencia
 
 QuickLeader se distribuye con [licencia MIT](LICENSE), © 2026 semilla.in.
