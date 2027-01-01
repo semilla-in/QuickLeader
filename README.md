@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/semilla-in/QuickLeader/releases/latest"><b>Versión 0.8.0</b></a> · 31 de diciembre de 2026
+  <a href="https://github.com/semilla-in/QuickLeader/releases/latest"><b>Versión 0.9.0</b></a> · 31 de diciembre de 2026
 </p>
 
 <p align="center">
@@ -17,9 +17,10 @@
   <a href="https://github.com/topics/screenshot"><code>screenshot</code></a>
   <a href="https://github.com/topics/speech-to-text"><code>speech-to-text</code></a>
   <a href="https://github.com/topics/windows"><code>windows</code></a>
+  <a href="https://github.com/topics/ia-feedback"><code>ia-feedback</code></a>
 </p>
 
-QuickLeader es un programa para Windows que agrega etiquetas, notas y marcas a una imagen copiada. Sirve para explicar una captura, revisar un diseño o dar indicaciones sobre una foto.
+QuickLeader es un programa para Windows que agrega etiquetas, notas, textos y marcas a una imagen copiada. Sirve para explicar una captura, revisar un diseño o dar indicaciones sobre una foto.
 
 <p align="center">
   <img src="docs/captura_principal.png" alt="Ventana de QuickLeader con un tablero de ventas anotado: tres etiquetas, un rectángulo, una flecha y un círculo, con las notas a la derecha" width="800">
@@ -39,17 +40,16 @@ QuickLeader es un programa para Windows que agrega etiquetas, notas y marcas a u
 ## Características
 
 - **Etiquetas en orden:** cada clic crea la letra que sigue. Si borras una, las demás se reordenan.
-- **Notas dictadas o escritas:** el micrófono de cada nota, también el de la general, convierte tu voz en texto, sin internet.
-- **Nota general:** escribe un comentario sobre toda la imagen, sin señalar un punto. Queda al final, con su propio título.
-- **Directo del portapapeles:** al abrir, carga la imagen que tengas copiada.
-- **Notas en la imagen:** al copiar, la lista queda debajo de la imagen. Un interruptor permite dejarla por fuera.
+- **Notas dictadas o escritas:** el micrófono de cada nota, también el de la general, convierte tu voz en texto, sin internet. La nota general comenta toda la imagen, sin señalar un punto.
+- **Directo del portapapeles:** al abrir, carga la imagen que tengas copiada. Al copiar el resultado, la lista de notas queda debajo; un interruptor permite dejarla por fuera.
 - **Marcas a tu gusto:** círculo, rectángulo y flecha, con el color, la opacidad y el grosor que elijas. El fondo se aplica al círculo y al rectángulo.
+- **Texto sobre la imagen:** escribe donde quieras y ajusta el color, el fondo, el tamaño y el ancho.
+- **Zonas que se mueven:** copia o corta un rectángulo o un óvalo de la imagen, y llévalo a otro lugar o cámbiale el tamaño.
+- **Capas:** mira todos los elementos en orden y arrástralos para pasarlos delante o detrás.
 - **Colores señalados:** el gotero muestra el color bajo el cursor y la zona ampliada, para acertar en el píxel. Con un clic crea una etiqueta con ese color, su código hexadecimal y su nota.
 - **Recorte:** ajusta las esquinas y los lados para dejar solo la parte que necesitas, o amplía la imagen con el color de relleno que elijas.
-- **Zoom:** acerca la imagen hasta 800 % para señalar con precisión. Las etiquetas conservan su tamaño en pantalla.
-- **Proyectos guardados:** conserva la imagen con sus etiquetas, notas y marcas para seguir editándola después.
-- **Varias imágenes a la vez:** cada una se abre en su propia pestaña.
-- **Fondo de damero:** elige el tamaño del cuadro y sus dos colores, para distinguir la imagen del fondo.
+- **Zoom:** acerca la imagen hasta 800 % para señalar con precisión. Las etiquetas conservan su tamaño en pantalla, y el damero del fondo se ajusta para distinguir la imagen.
+- **Proyectos guardados:** conserva la imagen con sus etiquetas, notas, textos y marcas para seguir editándola después. Cada imagen se abre en su propia pestaña.
 - **Nada se pierde sin aviso:** si cierras con cambios sin copiar o sin guardar, te ofrece guardar el proyecto.
 
 ## Instalación
@@ -73,13 +73,17 @@ El programa no está firmado: Windows puede mostrar un aviso la primera vez que 
 
 | Para… | Haz esto |
 |---|---|
-| Cambiar de herramienta | Pulsa **L**, **C**, **R**, **F**, **G** (gotero) o **X** (recorte) |
+| Cambiar de herramienta | Pulsa **L**, **C**, **R**, **F**, **T** (texto), **G** (gotero), **S** (zona) o **X** (recorte) |
 | Separar la etiqueta del punto que señala | Arrastra desde el punto al crearla, tan lejos como quieras |
 | Mover una etiqueta | Arrástrala. Si está separada, arrastra su punto de origen |
 | Comentar la imagen completa | Escribe o dicta en **Nota general**, abajo a la derecha |
 | Recortar la imagen | Pulsa **X**, arrastra las esquinas o los lados y pulsa **Recortar** o **Enter**. Las etiquetas y marcas que queden fuera se quitan; **Ctrl + Z** las recupera |
 | Ampliar la imagen | Con el recorte activo, arrastra las esquinas o los lados hacia fuera y elige el color en **Relleno** |
 | Señalar un color | Elige el gotero y haz clic en la imagen. Al mover el punto, toma el color del nuevo lugar |
+| Escribir sobre la imagen | Pulsa **T**, haz clic y escribe. Con doble clic lo vuelves a editar |
+| Cambiar el tamaño de un texto | Usa el control **Tamaño** o arrastra una esquina. Los lados cambian el ancho |
+| Copiar o cortar una zona | Pulsa **S**, arrastra sobre la imagen y pulsa **Copiar** o **Cortar**. El hueco queda con el color de **Relleno** |
+| Pasar un elemento delante o detrás | Entra en **Capas**, en el panel derecho, y arrástralo en la lista |
 | Cambiar una marca | Elígela y arrastra sus puntos, o cambia su color, **Fondo** y **Borde** |
 | Dejar solo el borde o solo el fondo | Lleva a 0 % el control del otro |
 | Hacer un círculo o un cuadrado perfecto | Mantén **Mayús** mientras arrastras |
@@ -100,7 +104,7 @@ El programa no está firmado: Windows puede mostrar un aviso la primera vez que 
 
 Las imágenes, las notas y la voz se procesan en tu equipo. No se envía nada por internet.
 
-En `%LOCALAPPDATA%\QuickLeader` se guardan tus preferencias y, solo cuando pulsas guardar, tus proyectos. Cada uno es un archivo `.qlp` con la imagen original, las etiquetas, las notas y las marcas. Al eliminarlo de la lista se borra del equipo.
+En `%LOCALAPPDATA%\QuickLeader` se guardan tus preferencias y, solo cuando pulsas guardar, tus proyectos. Cada uno es un archivo `.qlp` con la imagen, las etiquetas, las notas, los textos y las marcas. Al eliminarlo de la lista se borra del equipo.
 
 El dictado no agrega signos de puntuación.
 

@@ -4,6 +4,13 @@ Cambios de cada versión, de la más reciente a la más antigua.
 
 [Descargar la versión más reciente](https://github.com/semilla-in/QuickLeader/releases/latest) · [Volver al inicio](README.md)
 
+## Versión 0.9
+
+- **Zonas:** selecciona un rectángulo o un óvalo de la imagen y cópialo o córtalo. Queda como una imagen que puedes mover y cambiar de tamaño.
+- **Texto:** escribe directamente sobre la imagen, con el color, el fondo y el tamaño que elijas.
+- **Capas:** una pestaña nueva muestra todos los elementos en orden. Arrástralos para pasarlos delante o detrás, o elimínalos desde ahí.
+- **Lo nuevo queda delante:** cada elemento que agregas aparece sobre los anteriores, también sobre las etiquetas.
+
 ## Versión 0.8
 
 - **Recorte hacia fuera:** amplía la imagen y elige el color que rellena las zonas nuevas.
