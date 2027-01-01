@@ -4,6 +4,24 @@ Cambios de cada versión, de la más reciente a la más antigua.
 
 [Descargar la versión más reciente](https://github.com/semilla-in/QuickLeader/releases/latest) · [Volver al inicio](README.md)
 
+## Versión 0.10
+
+- **Librería:** guarda imágenes y dibujos SVG en grupos y arrástralos a cualquier proyecto. Puedes importarlos o pegarlos. De cada SVG decides si se podrán cambiar el color, el grosor y la línea.
+- **Páginas:** un proyecto puede tener varias, cada una con su imagen, sus elementos y sus notas. Las páginas en blanco se crean con el tamaño y el color que elijas.
+- **Presentación:** muestra el proyecto a pantalla completa, con las notas o sin ellas. Con un proyector, tu pantalla tiene un panel privado con las notas, la página siguiente y el tiempo.
+- **PDF:** exporta todas las páginas del proyecto en un solo archivo.
+- **Varios elementos a la vez:** elígelos con Mayús para moverlos, copiarlos, alinearlos o repartirlos a la misma distancia.
+- **Dos colores y tres líneas:** el fondo y el borde tienen cada uno su color, y la línea puede ser continua, de rayas o de puntos. El rectángulo puede tener esquinas redondas.
+- **Idiomas:** el programa está en español, inglés, chino, hindi y francés, y puedes crear tu propio idioma. El dictado tiene los mismos cinco; los nuevos se descargan solo si los pides.
+- **Elementos:** las notas y las capas ahora están en una sola lista.
+- **Pegar con más opciones:** una imagen pegada puede quedar como elemento, como página, en un proyecto nuevo o en lugar de la actual.
+- **Copiar y duplicar:** los mismos atajos sirven para todos los elementos: Ctrl + C, Ctrl + V, Ctrl + D y Supr.
+- **Formatos del recorte:** elige un tamaño común, como 1920 × 1080, o guarda los tuyos.
+- **Color de la imagen:** el selector de color tiene un gotero para tomarlo de cualquier punto.
+- **Nombre de los proyectos:** cámbialo desde la lista.
+
+Los proyectos que tengan dibujos SVG no se abren en versiones anteriores.
+
 ## Versión 0.9
 
 - **Zonas:** selecciona un rectángulo o un óvalo de la imagen y cópialo o córtalo. Queda como una imagen que puedes mover y cambiar de tamaño.
